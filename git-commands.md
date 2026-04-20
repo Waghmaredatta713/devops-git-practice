@@ -1,26 +1,34 @@
-# Git Commands Reference
+## Example
 
-## Setup & Config
-- `git config --global user.name "Name"`  
-  Sets your Git username  
-  Example: git config --global user.name "Datta"
+'''bash
+git branch -d feature-2
+'''
 
-- `git config --global user.email "email"`  
-  Sets your email  
 
-## Basic Workflow
-- `git init`  
-  Initializes a repo  
+## Connect Local Repo to GitHub Remote
 
-- `git add file`  
-  Adds file to staging area  
+'''bash
+git remote add origin
+'''
+## Connects your local repository to a GitHub remote repository.
 
-- `git commit -m "message"`  
-  Saves snapshot  
+## Push Main Branch
+'''bash
+git push -u origin main
+'''
+## Pushes the local main branch to GitHub and sets upstream tracking.
 
-## Viewing Changes
-- `git status`  
-  Shows file state  
 
-- `git log`  
-  Shows commit history  
+## Push Feature-1 Branch
+
+'''bash
+git push -u origin feature-1
+'''
+
+## Pushes the local feature-1 branch to GitHub and sets upstream tracking.
+
+## Example:
+
+'''bash
+git push -u origin feature-1
+'''
