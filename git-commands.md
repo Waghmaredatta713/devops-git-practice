@@ -24,3 +24,5 @@
 
 - `git log`  
   Shows commit history  
+
+its a start of git.
